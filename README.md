@@ -9,7 +9,7 @@ A lightweight, procedural Student Management System built using PHP, MySQL, HTML
 ## 🛠️ Tech Stack
 *   **Backend:** PHP (Procedural)
 *   **Database:** SQL (MySQL)
-*   **Frontend:** HTML5, CSS3
+*   **Frontend:** HTML, CSS
 
 ## 📂 Project Structure
 ```text
